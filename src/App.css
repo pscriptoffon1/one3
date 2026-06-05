@@ -1,0 +1,12 @@
+*{
+    box-sizing: border-box;
+}
+.bgg{
+    background-color: rgb(15, 76, 191);
+    width: 100%;
+    height: 50px;
+    color: white;
+}
+.tt{
+    text-align: center;
+}
